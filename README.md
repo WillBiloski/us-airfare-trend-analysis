@@ -7,6 +7,13 @@ This project analyzes how domestic U.S. airline fares changed from 1993 to 2024,
 
 The analysis is implemented in Jupyter notebooks and uses a cleaned dataset produced from raw flight-route and CPI sources.
 
+## My Contribution (William Biloski)
+
+I wrote the DuckDB SQL analysis of average fare by quarter and the seaborn chart of
+that result, which showed fares running about 2% higher in the first half of the year
+than the second. The regression models and hypothesis tests were written by my
+teammates. This is a fork of the original team repository.
+
 ## Repository Contents
 
 - `project.ipynb`: Main analysis notebook (EDA, modeling, conclusions).
@@ -74,7 +81,7 @@ Recommended order:
 
 ## Authors
 
-- Anderson Ramirez (`ar2527@cornell.edu`)
-- Cian Llerena (`cl2632@cornell.edu`)
-- Sophia Escalante (`sae85@cornell.edu`)
-- William Biloski (`wb292@cornell.edu`)
+- Anderson Ramirez
+- Cian Llerena
+- Sophia Escalante
+- William Biloski
